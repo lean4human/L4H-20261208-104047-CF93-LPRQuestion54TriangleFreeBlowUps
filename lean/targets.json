@@ -24,6 +24,30 @@
           "value": "当每个顶点的度都严格大于顶点总数的三分之一时，Brandt 与 Thomassé 的结构定理成立。问题 5.4 问的是，当所有顶点的度均不低于该阈值时，是否只需一个顶点满足严格不等式就能得到同样的分类。"
         }
       },
+      "review": {
+        "boundary_cases": "Minimum degree equality is allowed. The strict existential excludes the empty graph. Surjectivity excludes empty blow-up fibers.",
+        "correspondence": {
+          "conclusion": "The whole graph is a blow-up of an Andrásfai graph or a Vega graph.",
+          "correspondence": "The English and Chinese registration, frozen manuscript and Lean file preserve both degree comparisons and the same family disjunction. Relabelling to Fin n preserves all graph predicates and degrees.",
+          "definitions": "Section 1.1, p. 1 defines the blow-up and the cyclic Andrásfai graph. Section 4 and Figure 4.1, pp. 10–11 give the Vega graph and all four deletion patterns.",
+          "hypotheses": "A finite edge-maximal triangle-free simple graph on n vertices, with minimum degree at least n/3 and some vertex of degree strictly greater than n/3.",
+          "reviewer": "site-review-OqNdCeUYZb6n2cxwLRXwhCMaXVPu_-24d_e1K-vMcQU",
+          "scope": "Question 5.4 is the finite mixed-threshold question. Conjectures 5.2 and 5.3 concern D₄ and D₃ in finite graphs. Conjectures 5.6 and 5.7 concern local induced blow-ups and common-neighbor property thresholds, respectively.",
+          "source_statement": "Łuczak, Polcyn and Reiher, Strong Brandt–Thomassé Theorems, arXiv:2406.10745v1 (15 June 2024), §5.1, Question 5.4, printed and PDF p. 38."
+        },
+        "dependencies": "Mathlib SimpleGraph degree and clique modules. The fixed upstream declaration DegreeBoundaryCounterexample.result is used by the separate Lean disproof, which compiles against the exact frozen target.",
+        "domains": "Finite simple undirected graphs and natural orders. The base indices are i ≥ 1 for Andrásfai and i ≥ 2 with mu and nu binary for Vega.",
+        "evidence": {
+          "audit_sha256": "e29a5aad5e15b81045fe3a6d3c9114e60b76c4dd15cc58eedacf97011f89a2e2",
+          "owner_pull_request": 1,
+          "proposal_sha256": "6694ffd5936eb7062162267917ddd9e7fdc0a75c87c608413dc26521905a2880"
+        },
+        "nonvacuity": "The TrureTuring example has order 9, minimum degree 3 and degree 4 at vertex 7. It is maximal triangle-free, and its nine distinct open neighborhoods force any blow-up quotient to have order 9.",
+        "preparer": "site-publication-8e7215d80b38916b95bd1046936ddf2933fed37a",
+        "reviewer": "site-review-OqNdCeUYZb6n2cxwLRXwhCMaXVPu_-24d_e1K-vMcQU",
+        "source_sha256": "34c7d3acbaf482c40eb07cb970955ca9c7cbb1914db97601f7cb70948b789054",
+        "target_digest": "44acf8b3d00cfafb4082777ba66be0f7b2473d5a609f6cb8eb0b0e8e213b6593"
+      },
       "source": {
         "authors": [
           "Tomasz Łuczak",
@@ -36,7 +60,7 @@
         "revision": "8e7215d80b38916b95bd1046936ddf2933fed37a",
         "sha256": "34c7d3acbaf482c40eb07cb970955ca9c7cbb1914db97601f7cb70948b789054"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "44acf8b3d00cfafb4082777ba66be0f7b2473d5a609f6cb8eb0b0e8e213b6593"
     }
   }
