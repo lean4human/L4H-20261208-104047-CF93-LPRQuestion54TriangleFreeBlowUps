@@ -9,5 +9,35 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-104047-CF93-LPRQuestion54TriangleFreeBlowUps",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a maximal triangle-free graph on $n$ vertices with minimum degree $\\delta(G)\\ge n/3$. Suppose some vertex $v$ satisfies $\\deg_G(v)>n/3$. Must $G$ be a blow-up of an Andrásfai graph or of a Vega graph?\n\nA blow-up of a base graph $H$ replaces each vertex by a nonempty independent set. Two distinct sets have all edges between them if their vertices in $H$ are adjacent, and no edges otherwise.\n\nThe Andrásfai graph $\\Gamma_i$, for $i\\ge1$, has vertices in $\\mathbb Z/(3i-1)\\mathbb Z$, with adjacency when the cyclic difference is in $\\{i,\\ldots,2i-1\\}$. For $i\\ge2$, construct the Vega graph $\\Upsilon_i^{00}$ from $\\Gamma_i$, a disjoint hexagon $a-v-c-u-b-w-a$, and an edge $xy$. Using the inner labels $0,\\ldots,3i-2$, attach the blocks $0,\\ldots,i-1$, $i,\\ldots,2i-1$, and $2i,\\ldots,3i-2$ to both vertices of $\\{a,u\\}$, $\\{b,v\\}$, and $\\{c,w\\}$, respectively. Join $x$ to $a,b,c$ and $y$ to $u,v,w$. For $\\mu,\\nu\\in\\{0,1\\}$, obtain $\\Upsilon_i^{\\mu\\nu}$ by deleting $y$ if $\\mu=1$ and the inner vertex $2i-1$ if $\\nu=1$.",
+          "title": "Triangle-free graph blow-ups at the one-third degree threshold (Łuczak–Polcyn–Reiher, Question 5.4)",
+          "value": "Brandt and Thomassé's structural conclusion holds when every vertex has degree strictly above one third of the order. Question 5.4 asks whether a single vertex with strict inequality suffices when all vertices meet the weak bound."
+        },
+        "zh": {
+          "statement": "设 $G$ 是一个有 $n$ 个顶点的极大无三角图，最小度满足 $\\delta(G)\\ge n/3$，并且至少有一个顶点 $v$ 满足 $\\deg_G(v)>n/3$。问 $G$ 是否必为某个 Andrásfai 图或 Vega 图的膨胀（blow-up）？\n\n底图 $H$ 的膨胀是将每个顶点替换为一个非空独立集。两个不同的独立集之间是否有边由它们在 $H$ 中对应的顶点决定。对应顶点相邻时加入两集合之间的所有边，否则两集合之间没有边。\n\n当 $i\\ge1$ 时，Andrásfai 图 $\\Gamma_i$ 的顶点集为 $\\mathbb Z/(3i-1)\\mathbb Z$，两个顶点相邻当且仅当循环差属于 $\\{i,\\ldots,2i-1\\}$。当 $i\\ge2$ 时，从 $\\Gamma_i$、与它不交的六边形 $a-v-c-u-b-w-a$ 以及边 $xy$ 构造 Vega 图 $\\Upsilon_i^{00}$。内层顶点编号为 $0,\\ldots,3i-2$，将它们按编号 $0,\\ldots,i-1$、$i,\\ldots,2i-1$ 和 $2i,\\ldots,3i-2$ 分成三组，依次将各组的每个顶点与 $\\{a,u\\}$、$\\{b,v\\}$ 和 $\\{c,w\\}$ 中的两个顶点都连边。再把 $x$ 与 $a,b,c$ 连边，把 $y$ 与 $u,v,w$ 连边。对 $\\mu,\\nu\\in\\{0,1\\}$，在 $\\mu=1$ 时删除 $y$，在 $\\nu=1$ 时删除内层顶点 $2i-1$，得到 $\\Upsilon_i^{\\mu\\nu}$。",
+          "title": "三分之一度数阈值下的无三角图膨胀（Łuczak、Polcyn 与 Reiher 的问题 5.4）",
+          "value": "当每个顶点的度都严格大于顶点总数的三分之一时，Brandt 与 Thomassé 的结构定理成立。问题 5.4 问的是，当所有顶点的度均不低于该阈值时，是否只需一个顶点满足严格不等式就能得到同样的分类。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Tomasz Łuczak",
+          "Joanna Polcyn",
+          "Christian Reiher"
+        ],
+        "locator": "arXiv:2406.10745v1, §5.1 (Finite graphs), Question 5.4, p. 38. Blow-ups and Andrásfai graphs in §1.1, p. 1. Vega graphs in §4 and Figure 4.1, pp. 10–11.",
+        "path": "README.md",
+        "prior_credit": "Łuczak, Polcyn, and Reiher posed Question 5.4 in the cited version. The TrureTuring result at the pinned commit verifies a nine-vertex counterexample and rules out blow-ups of every simple base graph of an Andrásfai or Vega order. The TrureTuring problem record credits Brendan McKay’s Ramsey graph catalogue for a prior occurrence of the graph.",
+        "revision": "8e7215d80b38916b95bd1046936ddf2933fed37a",
+        "sha256": "34c7d3acbaf482c40eb07cb970955ca9c7cbb1914db97601f7cb70948b789054"
+      },
+      "state": "preparing",
+      "target_digest": "44acf8b3d00cfafb4082777ba66be0f7b2473d5a609f6cb8eb0b0e8e213b6593"
+    }
+  }
 }
