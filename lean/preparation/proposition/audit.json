@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The empty and one-vertex cases cannot have the required strict degree witness.",
+      "clause": "finite-maximal-triangle-free",
+      "conclusion": "The structural conclusion is asserted for every graph also satisfying the two degree conditions.",
+      "definitions": "CliqueFree 3 is triangle-freeness. Maximality uses the graph order by edge inclusion on the same carrier.",
+      "dependencies": "Mathlib SimpleGraph, CliqueFree and order-theoretic Maximal.",
+      "hypotheses": "The graph itself is triangle-free and has no proper triangle-free edge extension. Decidable adjacency is available classically on any finite graph.",
+      "nonvacuity": "The certified graph on Fin 9 is triangle-free and every distinct nonadjacent pair has a common neighbor.",
+      "quantifiers": "Every natural n and every simple graph on Fin n is covered. Every finite graph has such a relabelling.",
+      "scope_and_credit": "Łuczak, Polcyn and Reiher, Question 5.4, §5.1, p. 38.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The equality boundary for the minimum degree is included. The single strict condition makes order zero vacuous.",
+      "clause": "degree-thresholds",
+      "conclusion": "Both degree hypotheses are required in the implication leading to the blow-up assertion.",
+      "definitions": "G.minDegree is the minimum vertex degree on the nonempty finite carrier. G.degree v counts neighbors of v.",
+      "dependencies": "Mathlib finite SimpleGraph degree and minDegree.",
+      "hypotheses": "Clearing the positive denominator 3 gives the weak minimum bound and the strict existential bound exactly.",
+      "nonvacuity": "In the certified nine-vertex graph the minimum degree is 3 and vertex 7 has degree 4.",
+      "quantifiers": "The minimum is taken over the whole finite graph and the strict inequality requires just one vertex.",
+      "scope_and_credit": "Question 5.4 sets the mixed degree boundary. The prior paragraph discusses regular graphs at equality.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Singleton fibers are allowed. Missing base edges give empty cross-fiber edge sets.",
+      "clause": "blow-up",
+      "conclusion": "A blow-up partition gives q by assigning each vertex to its base fiber, and conversely q gives the partition.",
+      "definitions": "Surjectivity makes every fiber nonempty. Base looplessness makes each fiber independent. The biconditional specifies exactly the edges across fibers.",
+      "dependencies": "SimpleGraph looplessness, adjacency and Function.Surjective.",
+      "hypotheses": "G and H are simple graphs and the finite base is drawn from the two specified families.",
+      "nonvacuity": "Identity on a base graph is a blow-up map with all fibers singletons.",
+      "quantifiers": "There is a single quotient map q, with an adjacency biconditional for all vertex pairs.",
+      "scope_and_credit": "The convention appears in §1.1, p. 1. It governs both families in Question 5.4.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At i=1 the graph is K₂, and the difference zero is excluded throughout this family.",
+      "clause": "andrasfai",
+      "conclusion": "The graph supplied to IsBlowUp in the first branch has exactly the Andrásfai adjacencies.",
+      "definitions": "Fin (3i−1) enumerates the residues. The interval i through 2i−1 is invariant under taking complement in 3i−1, so the absolute-difference condition agrees with the cyclic condition.",
+      "dependencies": "The cyclic definition in §1.1 and natural-number subtraction on Fin representatives.",
+      "hypotheses": "The family branch imposes i at least 1.",
+      "nonvacuity": "At i=2 the order is 5, and the adjacency by differences 2 and 3 is the five-cycle.",
+      "quantifiers": "The first branch of the conclusion ranges over every integer i at least 1 and the definition tests every pair of residues.",
+      "scope_and_credit": "The question uses the Andrásfai family defined in §1.1, p. 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At i=2 and mu=nu=1, two vertices are removed and the Vega order is 11.",
+      "clause": "vega",
+      "conclusion": "The second branch uses the four Vega variants themselves and applies the same blow-up relation.",
+      "definitions": "On the inner summand, innerLabel skips 2i−1 precisely when nu is 1. Outer labels in order are a,v,c,u,b,w,x,y, and the outer summand omits y precisely when mu is 1. Adjacency uses the induced inner edges, the three specified color attachments, the outer hexagon, xy, and the specified neighbors of x and y.",
+      "dependencies": "Uses the Andrásfai definition and disjoint finite summands. Section 4 and Figure 4.1 specify the whole adjacency pattern.",
+      "hypotheses": "The constraints i at least 2 and mu, nu at most 1 keep the summand sizes and deletions in the source-family range.",
+      "nonvacuity": "At i=2 and mu=nu=0, the construction has a five-vertex inner graph and eight outer vertices.",
+      "quantifiers": "The second branch covers every i at least 2 and all four pairs of binary indices mu and nu.",
+      "scope_and_credit": "Łuczak, Polcyn and Reiher define these Vega variants in §4, pp. 10–11.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The smallest base in the first family has order 2. The smallest in the second has order 11.",
+      "clause": "classification",
+      "conclusion": "The disjunction gives precisely the proposed universal classification in Question 5.4.",
+      "definitions": "The alternatives are the Andrásfai family and the Vega family, with their source index constraints.",
+      "dependencies": "Uses LPR54.IsBlowUp and both source-family constructions. The subsequent formal disproof independently compiles against this target.",
+      "hypotheses": "The domain is the entire finite maximal triangle-free graph from the hypotheses.",
+      "nonvacuity": "The finite counterexample has nine distinct open neighborhoods, so any such quotient would have order 9. Neither family has order 9.",
+      "quantifiers": "Each graph meeting the hypotheses is asserted to admit at least one base and an associated blow-up map.",
+      "scope_and_credit": "The original question is due to Łuczak, Polcyn and Reiher. TrureTuring supplied the later formal disproof and cites Brendan McKay’s graph catalogue for an occurrence of the graph.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6694ffd5936eb7062162267917ddd9e7fdc0a75c87c608413dc26521905a2880",
+  "repository": "lean4human/L4H-20261208-104047-CF93-LPRQuestion54TriangleFreeBlowUps",
+  "reviewer_operation": "site-review-OqNdCeUYZb6n2cxwLRXwhCMaXVPu_-24d_e1K-vMcQU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed arXiv text in §5.1 supplies the finite universal question with edge-maximal triangle-freeness and both degree bounds. Its cited definitions in §1.1 and §4 specify the blow-up relation and both base families. The finite carrier permits relabelling, the two natural inequalities clear the factor of three, and the surjective adjacency equivalence recovers precisely the nonempty independent fibers and base-controlled edges. The six clauses cover the domain, hypotheses, constructions and complete classification. The publication credits the original three proposers and the subsequently checked TrureTuring disproof.",
+  "source_digest": "34c7d3acbaf482c40eb07cb970955ca9c7cbb1914db97601f7cb70948b789054",
+  "target_id": "proposition"
+}
